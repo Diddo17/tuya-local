@@ -258,3 +258,12 @@ entities:
       - id: 56
         type: boolean
         name: switch
+  - entity: sensor
+    class: humidity
+    dps:
+      - id: 46
+        name: sensor
+        type: integer
+        class: measurement
+        unit: "%"
+        optional: true
